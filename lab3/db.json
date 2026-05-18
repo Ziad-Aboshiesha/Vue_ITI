@@ -1,0 +1,20 @@
+{
+  "students": [
+    {
+      "name": "ziad123",
+      "city": "kfs",
+      "id": "1whzloX3LuA"
+    },
+    {
+      "id": "G1GZZQvVQqw",
+      "name": "mohamed",
+      "city": "alex"
+    },
+    {
+      "id": "eIloDHOBtBE",
+      "name": "moh",
+      "city": "alex"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
